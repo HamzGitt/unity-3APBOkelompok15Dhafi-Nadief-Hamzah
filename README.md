@@ -1,0 +1,4 @@
+Persami 
+Genre 
+- Survival
+- Puzzle
